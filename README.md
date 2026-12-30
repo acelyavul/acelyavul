@@ -2,7 +2,7 @@
 
 # Acelya Vuluvan
 
-Hi! I am Fullstack Engineer, currently living in Istanbul.
+Hi! I am Software Engineer, currently living in Istanbul.
 
 [Portfolio](https://www.vuluvan.com) 
 
